@@ -10,6 +10,8 @@ Repositorio de actividades prácticas sobre servicios fundamentales de AWS utili
   - [A1: Ciclo de vida de un bucket en S3](#a1-ciclo-de-vida-de-un-bucket-en-s3)
   - [A2: Un rol para tu instancia EC2](#a2-un-rol-para-tu-instancia-ec2)
   - [A3: Tu primer servidor en EC2](#a3-tu-primer-servidor-en-ec2)
+- [Semana 3](#semana-3)
+  - [A1: Desplegar un backend dockerizado en EC2](#a1-desplegar-un-backend-dockerizado-en-ec2)
 
 ---
 
@@ -34,3 +36,9 @@ Repositorio de actividades prácticas sobre servicios fundamentales de AWS utili
 #### A3: Tu primer servidor en EC2
 - **Carpeta:** [`Semana_2/A3-primer-servidor-ec2`](Semana_2/A3-primer-servidor-ec2/practica-ec2/activity-ec2.md)
 - **Descripción:** Lanzamiento de una instancia EC2 (`t3.micro` con Amazon Linux 2023) configurada con un script de inicio para levantar un servidor web, par de llaves `.pem` y security group (puerto 80 abierto y puerto 22 restringido a la IP propia). Se verifica desde la instancia el consumo de S3 usando el rol de IAM sin credenciales locales, el cambio de IP pública entre estados (`stopped`/`running`) y la eliminación final de todos los recursos.
+
+### Semana 3
+
+#### A1: Desplegar un backend dockerizado en EC2
+- **Carpeta:** [`Semana_3/A1-desplegar-backend-docker-ec2`](Semana_3/A1-desplegar-backend-docker-ec2/practica-ec2-docker/activity.md)
+- **Descripción:** Creación y administración de una instancia EC2 (Amazon Linux 2023) desde la consola web de AWS con grupo de seguridad (SSH restringido y puerto de la API abierto) y 20 GiB de almacenamiento (se dejó asignado con 64 GiB, debido a que EC2 no permite disminuir el almacenamiento, sino aumentarlo). Incluye la instalación de Docker, Docker Compose y Buildx, despliegue del backend desde GitHub con variables de entorno en `.env`, pruebas de la API desde internet, gestión de estados (`detener`/`iniciar`) y limpieza final de recursos.
