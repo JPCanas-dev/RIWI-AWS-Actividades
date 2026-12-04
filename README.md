@@ -12,6 +12,7 @@ Repositorio de actividades prácticas sobre servicios fundamentales de AWS utili
   - [A3: Tu primer servidor en EC2](#a3-tu-primer-servidor-en-ec2)
 - [Semana 3](#semana-3)
   - [A1: Desplegar un backend dockerizado en EC2](#a1-desplegar-un-backend-dockerizado-en-ec2)
+  - [A2: Conectar el backend a PostgreSQL en RDS](#a2-conectar-el-backend-a-postgresql-en-rds)
 
 ---
 
@@ -42,3 +43,7 @@ Repositorio de actividades prácticas sobre servicios fundamentales de AWS utili
 #### A1: Desplegar un backend dockerizado en EC2
 - **Carpeta:** [`Semana_3/A1-desplegar-backend-docker-ec2`](Semana_3/A1-desplegar-backend-docker-ec2/practica-ec2-docker/activity.md)
 - **Descripción:** Creación y administración de una instancia EC2 (Amazon Linux 2023) desde la consola web de AWS con grupo de seguridad (SSH restringido y puerto de la API abierto) y 20 GiB de almacenamiento (se dejó asignado con 64 GiB, debido a que EC2 no permite disminuir el almacenamiento, sino aumentarlo). Incluye la instalación de Docker, Docker Compose y Buildx, despliegue del backend desde GitHub con variables de entorno en `.env`, pruebas de la API desde internet, gestión de estados (`detener`/`iniciar`) y limpieza final de recursos.
+
+#### A2: Conectar el backend a PostgreSQL en RDS
+- **Carpeta:** [`Semana_3/A2-backend-con-postgres-ec2-rds`](Semana_3/A2-backend-con-postgres-ec2-rds/activity-backend-con-rds.md)
+- **Descripción:** Creación de una instancia de base de datos PostgreSQL administrada en Amazon RDS (sin acceso público y conectada exclusivamente al grupo de seguridad de la instancia EC2). Incluye la verificación de conectividad desde EC2 con `psql` y SSL, actualización de las variables de conexión del backend en `.env`, reconstrucción del contenedor Docker, validación de datos persistidos y limpieza final de los recursos.
